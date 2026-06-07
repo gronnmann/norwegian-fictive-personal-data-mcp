@@ -1,0 +1,24 @@
+[project]
+name = "fictive-sampler-no"
+version = "0.1.0"
+description = "MCP server that samples fictive Norwegian phone numbers, fødselsnummer, and license plates for fiction writing."
+readme = "README.md"
+license = { text = "MIT" }
+requires-python = ">=3.10"
+dependencies = [
+    "mcp>=1.12",
+]
+
+[project.urls]
+Homepage = "https://github.com/gronnmann/norwegian-fictive-personal-data-mcp"
+Repository = "https://github.com/gronnmann/norwegian-fictive-personal-data-mcp"
+
+[project.scripts]
+fictive-sampler-no = "fictive_sampler_no.__main__:main"
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/fictive_sampler_no"]
